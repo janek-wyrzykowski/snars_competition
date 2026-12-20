@@ -1,0 +1,8 @@
+Jan Wyrzykowski, Tomasz Żochowski
+https://github.com/janek-wyrzykowski/snars_competition
+D1-K=2.csv, 0.008
+D1-UNC.csv, 0.039
+D2-K=7.csv, 0.023
+D2-UNC.csv, 0.052
+D3-K=12.csv, 0.042
+D3-UNC.csv, 0.022
